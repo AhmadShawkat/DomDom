@@ -75,7 +75,6 @@ def main():
 
             continue
 
-        # FINAL ANSWER
         if response.text:
             print(response.text)
 
